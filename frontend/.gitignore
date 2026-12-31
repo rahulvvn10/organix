@@ -1,0 +1,18 @@
+@'
+node_modules/
+**/node_modules/
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+venv/
+**/venv/
+__pycache__/
+.pytest_cache/
+chroma_db/
+**/chroma_db/
+dist/
+**/dist/
+backend/uploads/
+'@ | Set-Content -Encoding utf8 .gitignore
